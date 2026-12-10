@@ -49,4 +49,4 @@
 - unlockable abilities:
     - spend 3 fever to boost your combat rolls by 1 base power and 1 final power
     - on a tick that would kill you, if you have 50+ fever, drain all of it to survive with 1 hp
-spend 10 fever to improve odds of something (yeah do whatever the fuck you want
+    - spend 10 fever to improve odds of something (yeah do whatever the fuck you want     
